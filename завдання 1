@@ -1,0 +1,19 @@
+import math
+
+def expression(alpha):
+    z = (math.sqrt(2) / 2) * math.sin(alpha / 2)
+    return z
+
+def amoeba(n):
+    divisions = n // 3
+    return 2 ** divisions
+
+alpha = float(input("Введіть значення α (у радіанах): "))
+print("Значення виразу z =", expression(alpha))
+
+n = int(input("Введіть кількість годин: "))
+
+while n < 0:
+    n = int(input("Кількість годин не може бути від'ємною, введіть ще раз: "))
+
+print("Кількість амеб через", n, "годин =", amoeba(n))

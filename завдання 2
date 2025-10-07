@@ -1,0 +1,4 @@
+	Вміст файлу mod.py:
+def amoeba(n):
+    divisions = n // 3   # кожні 3 години амеба ділиться на 2
+    return 2 ** divisions
